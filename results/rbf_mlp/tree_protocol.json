@@ -1,0 +1,25 @@
+{
+  "datasets": [
+    "HAM10000",
+    "Blood cell"
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "alphas": [
+    0,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "selection": "two inner folds; minimum mean balanced error; ties prefer fewer leaves",
+  "pruning": "CART minimal cost-complexity post-pruning",
+  "threshold": 0.5,
+  "tree": "Gini; balanced class weights; no scaling needed"
+}

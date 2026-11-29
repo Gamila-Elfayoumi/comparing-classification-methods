@@ -1,0 +1,27 @@
+{
+  "datasets": [
+    "HAM10000",
+    "Blood cell"
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "train_n": 750,
+  "test_n": 300,
+  "sizes": [
+    16,
+    32,
+    64
+  ],
+  "positive_labels": {
+    "HAM10000": "melanoma",
+    "Blood cell": "anomaly"
+  },
+  "selection": "two inner folds; highest mean average precision",
+  "decision_threshold": 0.5,
+  "cpu": "process_time; single thread; tuning plus final fit plus prediction",
+  "rbf": "Gaussian K-means centers; per-center RMS width from three nearest centers; balanced logistic output",
+  "mlp": "single ReLU hidden layer; Adam backpropagation; early stopping"
+}
