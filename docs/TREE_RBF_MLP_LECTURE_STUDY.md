@@ -52,7 +52,7 @@ For blood cells, the RBF model has slightly higher average precision and ROC AUC
 
 ## Figures and reproduction
 
-The 22-slide deck is `deliverables/RBF_MLP_Tree_Pruning.pptx`. Figures in `results/rbf_mlp/figures/` include error, precision, recall, ROC and PR curves, confusion matrices, CPU, pruning sensitivity, and MLP loss. Run:
+The 26-slide deck is `deliverables/RBF_MLP_Tree_Pruning.pptx`. Slides 4–7 contain editable diagrams of record structure, feature construction, preprocessing, and model evaluation. All 26 slides include a speaking script in PowerPoint speaker notes; `docs/RBF_MLP_TREE_PRESENTER_GUIDE.md` contains the same script and anticipated examiner questions. Figures in `results/rbf_mlp/figures/` include error, precision, recall, ROC and PR curves, confusion matrices, CPU, pruning sensitivity, and MLP loss. Run:
 
 ```powershell
 python src/rbf_mlp_comparison.py
