@@ -87,5 +87,11 @@ This is a small, explicitly preliminary computational comparison. Its lower-reso
 - `docs/PAPER_ADAPTATION.md`: RLWOA-SOFL concepts, differences from the fMRI paper, and measured two-dataset interpretation.
 - `src/paper_rlwoa_sofl.py` and `src/plot_paper_adaptation.py`: paper-inspired search/classification benchmark and figures.
 - `kaggle/paper_rlwoa_sofl.ipynb`: self-contained two-dataset paper-adaptation notebook.
+- `docs/IMAGE_FEATURE_ENGINEERING_STUDY.md`: methods, measured HAM10000 image-feature results, interpretation, and limitations.
+- `src/image_feature_study.py` and `src/plot_image_feature_study.py`: reproducible GLCM, LBP, Gabor, Haar, CNN, and SIFT-feasibility analysis.
+- `results/image_features/`: per-run metrics, predictions, CPU timings, figures, and a real RGB sample reconstructed from the HAM10000 pixel CSV.
+- `deliverables/AML_image_feature_engineering.pptx`: new 22-slide image-feature presentation with diagrams and speaker notes.
+
+The image-feature experiment currently uses HAM10000 because the available blood-cell file contains numeric measurements but no microscopy images. The promised blood-cell image archive and image-to-label mapping are needed for its image-feature phase. See the dedicated study document for the exact evaluation protocol and reproduction commands.
 
 Source datasets retain their own licenses and must be cited separately.

@@ -1,0 +1,11 @@
+{
+  "row_index": 1211,
+  "image_id": "ISIC_0025964",
+  "diagnosis": "mel",
+  "native_shape": [
+    8,
+    8,
+    3
+  ],
+  "display": "nearest-neighbor enlargement of original 8x8 RGB values"
+}

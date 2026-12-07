@@ -1,0 +1,7 @@
+seed,method,native_image,images_checked,zero_keypoint_fraction,mean_keypoints,detection_cpu_seconds,status
+11,SIFT,8x8 RGB,300,0.55,0.7066666666666667,1.09375,diagnostic only; no classifier fitted
+11,SURF,8x8 RGB,0,,,,OpenCV SURF_create unavailable
+23,SIFT,8x8 RGB,300,0.57,0.76,0.96875,diagnostic only; no classifier fitted
+23,SURF,8x8 RGB,0,,,,OpenCV SURF_create unavailable
+37,SIFT,8x8 RGB,300,0.5566666666666666,0.7533333333333333,0.953125,diagnostic only; no classifier fitted
+37,SURF,8x8 RGB,0,,,,OpenCV SURF_create unavailable

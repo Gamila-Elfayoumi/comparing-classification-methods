@@ -1,0 +1,19 @@
+{
+  "dataset": "HAM10000 8x8 RGB",
+  "positive_class": "melanoma",
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "train_n": 750,
+  "test_n": 300,
+  "split": "lesion-disjoint outer split; stratified subsampling",
+  "classifier": "StandardScaler then balanced logistic regression for each feature set",
+  "decision_threshold": 0.5,
+  "cpu": "process_time, one numerical thread, extraction plus fit plus prediction",
+  "cnn": "supervised 8x8 CNN, 32-dimensional penultimate embedding; group-disjoint inner early stopping; refit on full outer train",
+  "sift": "native 8x8 diagnostic only",
+  "surf": "requires OpenCV SURF_create and suitable high-resolution images",
+  "blood": "tabular-only source; image feature methods not applied"
+}
