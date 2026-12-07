@@ -1,9 +1,10 @@
 data/ham/
 data/blood/
+data/blood_images_source.zip
+data/fashion/
 __pycache__/
 *.pyc
 .venv/
 .tmp/
 .qa/
 results/raw/
-notebook_output/

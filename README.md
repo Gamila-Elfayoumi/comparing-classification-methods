@@ -92,6 +92,10 @@ This is a small, explicitly preliminary computational comparison. Its lower-reso
 - `results/image_features/`: per-run metrics, predictions, CPU timings, figures, and a real RGB sample reconstructed from the HAM10000 pixel CSV.
 - `deliverables/AML_image_feature_engineering.pptx`: new 22-slide image-feature presentation with diagrams and speaker notes.
 
-The image-feature experiment currently uses HAM10000 because the available blood-cell file contains numeric measurements but no microscopy images. The promised blood-cell image archive and image-to-label mapping are needed for its image-feature phase. See the dedicated study document for the exact evaluation protocol and reproduction commands.
+The first image-feature experiment uses the HAM10000 8×8 RGB pixel table. Its separate documentation records the exact evaluation protocol and limitations.
+
+## Original blood-cell RGB image study
+
+The follow-up study uses a **separate, real microscopy image dataset**, [Blood Cell Images](https://www.kaggle.com/datasets/paultimothymooney/blood-cells). It analyzes 294 original 640×480 RGB scenes labeled neutrophil or eosinophil and excludes the 12,500 augmented derivative images. See [the full data and method flow](docs/BLOOD_IMAGE_FEATURE_STUDY.md), the [new presentation](deliverables/AML_original_blood_image_features.pptx), and `results/blood_image_features/` for measured results and a genuine RGB sample. Run `python data/download_blood_images.py`, `python src/blood_image_feature_study.py`, and `python src/plot_blood_image_features.py` to reproduce it. The raw image archive is gitignored.
 
 Source datasets retain their own licenses and must be cited separately.

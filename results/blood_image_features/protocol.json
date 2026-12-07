@@ -1,0 +1,28 @@
+{
+  "dataset": "Blood Cell Images original dataset-master JPEGs",
+  "source": "https://www.kaggle.com/datasets/paultimothymooney/blood-cells",
+  "classes": [
+    "NEUTROPHIL",
+    "EOSINOPHIL"
+  ],
+  "positive": "EOSINOPHIL",
+  "n": 294,
+  "class_counts": {
+    "NEUTROPHIL": 206,
+    "EOSINOPHIL": 88
+  },
+  "image_original": "640x480 RGB",
+  "image_features": "128x128 RGB",
+  "cnn_input": "64x64 RGB",
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "split": "three stratified image-level 70/30 splits; no patient identifiers supplied",
+  "classifier": "training-only StandardScaler and balanced logistic regression",
+  "threshold": 0.5,
+  "cpu": "process_time; single numerical thread; feature extraction or CNN training plus downstream fit and prediction",
+  "sift": "32-word codebook fitted on training descriptors only",
+  "surf": "unavailable in installed OpenCV build; no score claimed"
+}

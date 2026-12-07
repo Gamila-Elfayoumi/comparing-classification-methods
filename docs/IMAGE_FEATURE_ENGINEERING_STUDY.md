@@ -4,7 +4,7 @@
 
 The supplied handwritten task lists GLCM, LBP, their combination, Gabor filtering, wavelets, SIFT, SURF, and deep learning feature engineering. This experiment compares the methods that can be evaluated honestly on the repository's available HAM10000 **8×8 RGB CSV**. The RGB sample in the presentation is reconstructed from row 1211, image ID `ISIC_0025964`, diagnosis `mel`. It is enlarged by nearest-neighbor display only; the model input remains 8×8.
 
-The repository's blood-cell file contains 22 numerical measurements and no microscopy images. The user plans to provide a blood-cell image archive and labels. Image-feature results for blood cells are therefore pending; this study does not reshape the tabular rows into fictitious images.
+The repository's blood-cell anomaly table contains 22 numerical measurements and no microscopy images. This HAM experiment does not reshape those rows into fictitious images. A separate follow-up uses original microscopy JPEGs from the Blood Cell Images dataset; see `docs/BLOOD_IMAGE_FEATURE_STUDY.md`.
 
 ## Data and comparison protocol
 
@@ -46,7 +46,7 @@ The installed OpenCV build has no `xfeatures2d.SURF_create`. OpenCV documents SU
 
 ## Limitations and next data request
 
-The 8×8 CSV is a heavily compressed visual representation. GLCM quantization, one-pixel LBP neighborhoods, tiny Gabor kernels, and two-level wavelets are constrained by that resolution. The CNN learns from only 750 outer-training records per split. This is a controlled feature-engineering demonstration, not a clinical diagnostic study. The next phase requires the promised blood-cell image archive plus a mapping from image filename to anomaly label and, ideally, patient ID for a patient-disjoint split.
+The 8×8 CSV is a heavily compressed visual representation. GLCM quantization, one-pixel LBP neighborhoods, tiny Gabor kernels, and two-level wavelets are constrained by that resolution. The CNN learns from only 750 outer-training records per split. This is a controlled feature-engineering demonstration, not a clinical diagnostic study. The separate original blood-cell image study evaluates genuine microscopy JPEGs, though patient-disjoint analysis still requires patient IDs.
 
 ## Reproduce
 

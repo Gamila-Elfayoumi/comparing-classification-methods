@@ -8,3 +8,6 @@ statsmodels>=0.14
 python-docx>=1.2
 python-pptx>=1.0
 requests>=2.32
+opencv-python>=4.8
+Pillow>=10
+torch>=2.2
